@@ -1,0 +1,31 @@
+{
+	"lineWidth": 120,
+	"indentWidth": 4,
+	"useTabs": true,
+	"newLineKind": "lf",
+	"typescript": {
+		"semicolons": "asi",
+		"quoteStyle": "preferSingle",
+		"trailingCommas": "onlyMultiLine",
+		"arrowFunction.useParentheses": "force",
+		"binaryExpression.linePerExpression": true,
+		"memberExpression.linePerExpression": true,
+		"conditionalExpression.useNestedIndentation": true,
+		"operatorPosition": "nextLine",
+		"module.sortImportDeclarations": "maintain"
+	},
+	"markup": {
+		"vBindStyle": "short",
+		"vOnStyle": "short",
+		"scriptIndent": true,
+		"styleIndent": true,
+		"useTabs": true,
+		"indentWidth": 4
+	},
+	"includes": ["src/**/*.{ts,vue,css}", "env.d.ts", "vite.config.ts", "vitest.config.ts"],
+	"plugins": [
+		"npm:@dprint/typescript@0.104.2",
+		"npm:dprint-plugin-markup@0.28.0",
+		"npm:dprint-plugin-malva@0.16.2"
+	]
+}

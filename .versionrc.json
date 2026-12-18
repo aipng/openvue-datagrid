@@ -1,0 +1,22 @@
+{
+  "types": [
+    {"type": "feat", "section": "Features"},
+    {"type": "fix", "section": "Bug Fixes"},
+    {"type": "docs", "section": "Documentation"},
+    {"type": "style", "section": "Styles"},
+    {"type": "refactor", "section": "Code Refactoring"},
+    {"type": "perf", "section": "Performance Improvements"},
+    {"type": "test", "section": "Tests"},
+    {"type": "build", "section": "Builds"},
+    {"type": "ci", "section": "Continuous Integration"},
+    {"type": "chore", "section": "Chores"},
+    {"type": "revert", "section": "Reverts"}
+  ],
+  "commitUrlFormat": "https://github.com/aipng/openvue-datagrid/commit/{{hash}}",
+  "compareUrlFormat": "https://github.com/aipng/openvue-datagrid/compare/{{previousTag}}...{{currentTag}}",
+  "issueUrlFormat": "https://github.com/aipng/openvue-datagrid/issues/{{id}}",
+  "scripts": {
+    "prerelease": "test \"$(git rev-parse --abbrev-ref HEAD)\" = master || (echo 'Release only from master' >&2; exit 1)",
+    "posttag": "git push --follow-tags origin master"
+  }
+}
