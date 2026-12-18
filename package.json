@@ -1,6 +1,6 @@
 {
 	"name": "@aipng/openvue-datagrid",
-	"version": "0.1.0",
+	"version": "1.0.0",
 	"description": "Server-side paged and sorted data grid for Vue 3 and OpenVue, translated to English, Czech and Slovak.",
 	"type": "module",
 	"module": "./dist/index.es.js",
